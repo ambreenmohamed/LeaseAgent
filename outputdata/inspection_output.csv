@@ -1,0 +1,550 @@
+Apartment,Status,Reason
+A103,Not Due,Lease has expired
+A101,Not Due,All inspections are up to date
+A102,Not Due,All inspections are up to date
+A104,Not Due,All inspections are up to date
+A105,Not Due,All inspections are up to date
+A108,Overdue,Lease Expired and Inspection Overdue
+A109,Overdue,Lease Expired and Inspection Overdue
+A106,Not Due,Recent Inspections and Active Lease
+A107,Not Due,Recent Inspections and Active Lease
+A110,Not Due,Recent Inspections and Active Lease
+A112,Not Due,Lease has ended
+A115,Not Due,Lease has ended
+A111,Not Due,All inspections are up to date
+A113,Not Due,All inspections are up to date
+A114,Not Due,All inspections are up to date
+A116,Not Due,All inspections are up to date
+A117,Not Due,All inspections are up to date
+A118,Not Due,All inspections are up to date
+A119,Overdue,"Lease has ended, all inspections are overdue"
+A120,Not Due,All inspections are up to date
+A125,Not Due,Lease has ended
+A121,Not Due,Recent inspections are up to date
+A122,Not Due,Recent inspections are up to date
+A123,Not Due,Recent inspections are up to date
+A124,Not Due,Recent inspections are up to date
+A126,Not Due,Lease has expired
+A128,Not Due,Lease has ended
+A127,Not Due,All inspections are up to date
+A129,Not Due,All inspections are up to date
+A130,Not Due,All inspections are up to date
+A103,Not Due,Lease has expired
+A101,Not Due,All inspections are up to date
+A102,Not Due,All inspections are up to date
+A104,Not Due,All inspections are up to date
+A105,Not Due,All inspections are up to date
+A108,Overdue,Lease Expired and Inspection Overdue
+A109,Overdue,Lease Expired and Inspection Overdue
+A106,Not Due,Recent Inspections and Active Lease
+A107,Not Due,Recent Inspections and Active Lease
+A110,Not Due,Recent Inspections and Active Lease
+A112,Not Due,Lease has ended
+A115,Not Due,Lease has ended
+A111,Not Due,All inspections are up to date
+A113,Not Due,All inspections are up to date
+A114,Not Due,All inspections are up to date
+A116,Not Due,All inspections are up to date
+A117,Not Due,All inspections are up to date
+A118,Not Due,All inspections are up to date
+A119,Overdue,"Lease has ended, all inspections are overdue"
+A120,Not Due,All inspections are up to date
+A125,Not Due,Lease has ended
+A121,Not Due,Recent inspections are up to date
+A122,Not Due,Recent inspections are up to date
+A123,Not Due,Recent inspections are up to date
+A124,Not Due,Recent inspections are up to date
+A126,Not Due,Lease has expired
+A128,Not Due,Lease has ended
+A127,Not Due,All inspections are up to date
+A129,Not Due,All inspections are up to date
+A130,Not Due,All inspections are up to date
+A103,Not Due,Lease has expired
+A101,Not Due,All inspections are up to date
+A102,Not Due,All inspections are up to date
+A104,Not Due,All inspections are up to date
+A105,Not Due,All inspections are up to date
+A108,Overdue,Lease Expired and Inspection Overdue
+A109,Overdue,Lease Expired and Inspection Overdue
+A106,Not Due,Recent Inspections and Active Lease
+A107,Not Due,Recent Inspections and Active Lease
+A110,Not Due,Recent Inspections and Active Lease
+A112,Not Due,Lease has ended
+A115,Not Due,Lease has ended
+A111,Not Due,All inspections are up to date
+A113,Not Due,All inspections are up to date
+A114,Not Due,All inspections are up to date
+A116,Not Due,All inspections are up to date
+A117,Not Due,All inspections are up to date
+A118,Not Due,All inspections are up to date
+A119,Overdue,"Lease has ended, all inspections are overdue"
+A120,Not Due,All inspections are up to date
+A125,Not Due,Lease has ended
+A121,Not Due,Recent inspections are up to date
+A122,Not Due,Recent inspections are up to date
+A123,Not Due,Recent inspections are up to date
+A124,Not Due,Recent inspections are up to date
+A126,Not Due,Lease has expired
+A127,Not Due,All inspections are up to date
+A128,Overdue,Lease has ended and inspections are overdue
+A129,Not Due,All inspections are up to date
+A130,Not Due,All inspections are up to date
+A103,Not Due,Lease has expired
+A101,Not Due,All inspections are up to date
+A102,Not Due,All inspections are up to date
+A104,Not Due,All inspections are up to date
+A105,Not Due,All inspections are up to date
+A108,Overdue,Lease Expired and Inspection Overdue
+A109,Overdue,Lease Expired and Inspection Overdue
+A106,Not Due,Recent Inspections and Active Lease
+A107,Not Due,Recent Inspections and Active Lease
+A110,Not Due,Recent Inspections and Active Lease
+A112,Not Due,Lease has ended
+A115,Not Due,Lease has ended
+A111,Not Due,All inspections are up to date
+A113,Not Due,All inspections are up to date
+A114,Not Due,All inspections are up to date
+A116,Not Due,All inspections are up to date
+A117,Not Due,All inspections are up to date
+A118,Not Due,All inspections are up to date
+A119,Overdue,"Lease has ended, all inspections are overdue"
+A120,Not Due,All inspections are up to date
+A125,Not Due,Lease has ended
+A121,Not Due,Recent inspections are up to date
+A122,Not Due,Recent inspections are up to date
+A123,Not Due,Recent inspections are up to date
+A124,Not Due,Recent inspections are up to date
+A126,Not Due,Lease has expired
+A128,Not Due,Lease has ended
+A127,Not Due,All inspections are up to date
+A129,Not Due,All inspections are up to date
+A130,Not Due,All inspections are up to date
+A103,Not Due,Lease has expired
+A101,Not Due,All inspections are up to date
+A102,Not Due,All inspections are up to date
+A104,Not Due,All inspections are up to date
+A105,Not Due,All inspections are up to date
+A108,Overdue,Lease Expired
+A109,Overdue,Lease Expired
+A106,Not Due,Recent Inspections
+A107,Not Due,Recent Inspections
+A110,Not Due,Recent Inspections
+A112,Not Due,Lease has ended
+A115,Not Due,Lease has ended
+A111,Not Due,All inspections are up to date
+A113,Not Due,All inspections are up to date
+A114,Not Due,All inspections are up to date
+A116,Not Due,All inspections are up to date
+A117,Not Due,All inspections are up to date
+A118,Not Due,All inspections are up to date
+A119,Overdue,"Lease has ended, all inspections are overdue"
+A120,Not Due,All inspections are up to date
+A125,Not Due,Lease has ended
+A121,Not Due,Recent inspections are up to date
+A122,Not Due,Recent inspections are up to date
+A123,Not Due,Recent inspections are up to date
+A124,Not Due,Recent inspections are up to date
+A126,Not Due,Lease has expired
+A128,Not Due,Lease has ended
+A127,Not Due,All inspections are up to date
+A129,Not Due,All inspections are up to date
+A130,Not Due,All inspections are up to date
+A103,Overdue,Last Painted inspection is overdue by 1 year
+A103,Overdue,Water Inspection is overdue by 1 year
+A104,Overdue,Last Painted inspection is overdue by 1 year
+A104,Overdue,Water Inspection is overdue by 1 year
+A105,Overdue,Last Painted inspection is overdue by 1 year
+A105,Overdue,Water Inspection is overdue by 1 year
+A108,Overdue,Last Painted inspection is overdue by 1 year.
+A108,Overdue,Water Inspection is overdue by 1 year.
+A109,Overdue,Last Painted inspection is overdue by 2 years.
+A109,Overdue,Water Inspection is overdue by 1 year.
+A110,Due,Last Painted inspection is due in 1 year.
+A110,Due,Water Inspection is due in 1 year.
+A112,Due,Water Inspection is due every 1 year
+A112,Due,Floor Inspection is due every 4 years
+A112,Due,Last Painted is due every 2 years
+A112,Due,Electricity Maintenance is due every 3 years
+A113,Due,Water Inspection is due every 1 year
+A113,Due,Floor Inspection is due every 4 years
+A113,Due,Last Painted is due every 2 years
+A113,Due,Electricity Maintenance is due every 3 years
+A114,Due,Water Inspection is due every 1 year
+A114,Due,Floor Inspection is due every 4 years
+A114,Due,Last Painted is due every 2 years
+A114,Due,Electricity Maintenance is due every 3 years
+A115,Due,Water Inspection is due every 1 year
+A115,Due,Floor Inspection is due every 4 years
+A115,Due,Last Painted is due every 2 years
+A115,Due,Electricity Maintenance is due every 3 years
+A118,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-05-26, which is more than 1 year ago."
+A120,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-07-12, which is more than 1 year ago."
+A118,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-26, which is more than 4 years ago."
+A120,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-06-29, which is more than 4 years ago."
+A118,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-01-25, which is more than 2 years ago."
+A120,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-01, which is more than 2 years ago."
+A118,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-01-27, which is more than 3 years ago."
+A120,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-09, which is more than 3 years ago."
+A117,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-30, which is more than 1 year ago."
+A119,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-08-13, which is more than 1 year ago."
+A117,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-07, which is more than 4 years ago."
+A119,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-01, which is more than 4 years ago."
+A117,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-05-24, which is more than 2 years ago."
+A119,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-10, which is more than 2 years ago."
+A117,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-15, which is more than 3 years ago."
+A119,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-07-06, which is more than 3 years ago."
+A116,Due,"Water Inspection is due every 1 year, but the last inspection was on 2026-06-03, which is more than 1 year ago."
+A116,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-23, which is more than 4 years ago."
+A116,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-02-06, which is more than 2 years ago."
+A116,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-08, which is more than 3 years ago."
+A125,Overdue,Water Inspection overdue by 1 year
+A125,Overdue,Floor Inspection overdue by 4 years
+A125,Overdue,Last Painted overdue by 2 years
+A125,Overdue,Electricity Maintenance overdue by 3 years
+A124,Overdue,Water Inspection overdue by 1 year
+A124,Overdue,Floor Inspection overdue by 4 years
+A124,Overdue,Last Painted overdue by 2 years
+A124,Overdue,Electricity Maintenance overdue by 3 years
+A123,Overdue,Water Inspection overdue by 1 year
+A123,Overdue,Floor Inspection overdue by 4 years
+A123,Overdue,Last Painted overdue by 2 years
+A123,Overdue,Electricity Maintenance overdue by 3 years
+A122,Overdue,Water Inspection overdue by 1 year
+A122,Overdue,Floor Inspection overdue by 4 years
+A122,Overdue,Last Painted overdue by 2 years
+A122,Overdue,Electricity Maintenance overdue by 3 years
+A121,Overdue,Water Inspection overdue by 1 year
+A121,Overdue,Floor Inspection overdue by 4 years
+A121,Overdue,Last Painted overdue by 2 years
+A121,Overdue,Electricity Maintenance overdue by 3 years
+A128,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-06-23, which is more than 1 year ago."
+A128,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-10, which is more than 4 years ago."
+A128,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-04-14, which is more than 2 years ago."
+A128,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A129,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-04-05, which is more than 1 year ago."
+A129,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-16, which is more than 4 years ago."
+A129,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-02-23, which is more than 2 years ago."
+A129,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-24, which is more than 3 years ago."
+A130,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-05, which is more than 1 year ago."
+A130,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2024-05-03, which is more than 4 years ago."
+A130,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-06-20, which is more than 2 years ago."
+A130,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A103,Overdue,Last Painted inspection is overdue by 1 year
+A103,Overdue,Water Inspection is overdue by 1 year
+A104,Overdue,Last Painted inspection is overdue by 1 year
+A104,Overdue,Water Inspection is overdue by 1 year
+A105,Overdue,Last Painted inspection is overdue by 1 year
+A105,Overdue,Water Inspection is overdue by 1 year
+A108,Overdue,Last Painted inspection is overdue by 1 year.
+A108,Overdue,Water Inspection is overdue by 1 year.
+A109,Overdue,Last Painted inspection is overdue by 2 years.
+A109,Overdue,Water Inspection is overdue by 1 year.
+A110,Due,Last Painted inspection is due in 1 year.
+A110,Due,Water Inspection is due in 1 year.
+A112,Due,Water Inspection is due every 1 year
+A112,Due,Floor Inspection is due every 4 years
+A112,Due,Last Painted is due every 2 years
+A112,Due,Electricity Maintenance is due every 3 years
+A113,Due,Water Inspection is due every 1 year
+A113,Due,Floor Inspection is due every 4 years
+A113,Due,Last Painted is due every 2 years
+A113,Due,Electricity Maintenance is due every 3 years
+A114,Due,Water Inspection is due every 1 year
+A114,Due,Floor Inspection is due every 4 years
+A114,Due,Last Painted is due every 2 years
+A114,Due,Electricity Maintenance is due every 3 years
+A115,Due,Water Inspection is due every 1 year
+A115,Due,Floor Inspection is due every 4 years
+A115,Due,Last Painted is due every 2 years
+A115,Due,Electricity Maintenance is due every 3 years
+A118,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-05-26, which is more than 1 year ago."
+A120,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-07-12, which is more than 1 year ago."
+A118,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-26, which is more than 4 years ago."
+A120,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-06-29, which is more than 4 years ago."
+A118,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-01-25, which is more than 2 years ago."
+A120,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-01, which is more than 2 years ago."
+A118,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-01-27, which is more than 3 years ago."
+A120,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-09, which is more than 3 years ago."
+A117,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-30, which is more than 1 year ago."
+A119,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-08-13, which is more than 1 year ago."
+A117,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-07, which is more than 4 years ago."
+A119,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-01, which is more than 4 years ago."
+A117,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-05-24, which is more than 2 years ago."
+A119,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-10, which is more than 2 years ago."
+A117,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-15, which is more than 3 years ago."
+A119,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-07-06, which is more than 3 years ago."
+A116,Due,"Water Inspection is due every 1 year, but the last inspection was on 2026-06-03, which is more than 1 year ago."
+A116,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-23, which is more than 4 years ago."
+A116,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-02-06, which is more than 2 years ago."
+A116,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-08, which is more than 3 years ago."
+A125,Overdue,Water Inspection overdue by 1 year
+A125,Overdue,Floor Inspection overdue by 4 years
+A125,Overdue,Last Painted overdue by 2 years
+A125,Overdue,Electricity Maintenance overdue by 3 years
+A124,Overdue,Water Inspection overdue by 1 year
+A124,Overdue,Floor Inspection overdue by 4 years
+A124,Overdue,Last Painted overdue by 2 years
+A124,Overdue,Electricity Maintenance overdue by 3 years
+A123,Overdue,Water Inspection overdue by 1 year
+A123,Overdue,Floor Inspection overdue by 4 years
+A123,Overdue,Last Painted overdue by 2 years
+A123,Overdue,Electricity Maintenance overdue by 3 years
+A122,Overdue,Water Inspection overdue by 1 year
+A122,Overdue,Floor Inspection overdue by 4 years
+A122,Overdue,Last Painted overdue by 2 years
+A122,Overdue,Electricity Maintenance overdue by 3 years
+A121,Overdue,Water Inspection overdue by 1 year
+A121,Overdue,Floor Inspection overdue by 4 years
+A121,Overdue,Last Painted overdue by 2 years
+A121,Overdue,Electricity Maintenance overdue by 3 years
+A128,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-06-23, which is more than 1 year ago."
+A128,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-10, which is more than 4 years ago."
+A128,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-04-14, which is more than 2 years ago."
+A128,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A129,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-04-05, which is more than 1 year ago."
+A129,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-16, which is more than 4 years ago."
+A129,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-02-23, which is more than 2 years ago."
+A129,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-24, which is more than 3 years ago."
+A130,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-05, which is more than 1 year ago."
+A130,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2024-05-03, which is more than 4 years ago."
+A130,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-06-20, which is more than 2 years ago."
+A130,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A103,Overdue,Last Painted inspection is overdue by 1 year
+A103,Overdue,Water Inspection is overdue by 1 year
+A104,Overdue,Last Painted inspection is overdue by 1 year
+A104,Overdue,Water Inspection is overdue by 1 year
+A105,Overdue,Last Painted inspection is overdue by 1 year
+A105,Overdue,Water Inspection is overdue by 1 year
+A108,Overdue,Last Painted inspection is overdue by 1 year.
+A108,Overdue,Water Inspection is overdue by 1 year.
+A109,Overdue,Last Painted inspection is overdue by 2 years.
+A109,Overdue,Water Inspection is overdue by 1 year.
+A110,Due,Last Painted inspection is due in 1 year.
+A110,Due,Water Inspection is due in 1 year.
+A112,Due,Water Inspection is due every 1 year
+A112,Due,Floor Inspection is due every 4 years
+A112,Due,Last Painted is due every 2 years
+A112,Due,Electricity Maintenance is due every 3 years
+A113,Due,Water Inspection is due every 1 year
+A113,Due,Floor Inspection is due every 4 years
+A113,Due,Last Painted is due every 2 years
+A113,Due,Electricity Maintenance is due every 3 years
+A114,Due,Water Inspection is due every 1 year
+A114,Due,Floor Inspection is due every 4 years
+A114,Due,Last Painted is due every 2 years
+A114,Due,Electricity Maintenance is due every 3 years
+A115,Due,Water Inspection is due every 1 year
+A115,Due,Floor Inspection is due every 4 years
+A115,Due,Last Painted is due every 2 years
+A115,Due,Electricity Maintenance is due every 3 years
+A118,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-05-26, which is more than 1 year ago."
+A120,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-07-12, which is more than 1 year ago."
+A118,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-26, which is more than 4 years ago."
+A120,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-06-29, which is more than 4 years ago."
+A118,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-01-25, which is more than 2 years ago."
+A120,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-01, which is more than 2 years ago."
+A118,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-01-27, which is more than 3 years ago."
+A120,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-09, which is more than 3 years ago."
+A117,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-30, which is more than 1 year ago."
+A119,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-08-13, which is more than 1 year ago."
+A117,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-07, which is more than 4 years ago."
+A119,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-01, which is more than 4 years ago."
+A117,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-05-24, which is more than 2 years ago."
+A119,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-10, which is more than 2 years ago."
+A117,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-15, which is more than 3 years ago."
+A119,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-07-06, which is more than 3 years ago."
+A116,Due,"Water Inspection is due every 1 year, but the last inspection was on 2026-06-03, which is more than 1 year ago."
+A116,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-23, which is more than 4 years ago."
+A116,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-02-06, which is more than 2 years ago."
+A116,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-08, which is more than 3 years ago."
+A125,Overdue,Water Inspection overdue by 1 year
+A125,Overdue,Floor Inspection overdue by 4 years
+A125,Overdue,Last Painted overdue by 2 years
+A125,Overdue,Electricity Maintenance overdue by 3 years
+A124,Overdue,Water Inspection overdue by 1 year
+A124,Overdue,Floor Inspection overdue by 4 years
+A124,Overdue,Last Painted overdue by 2 years
+A124,Overdue,Electricity Maintenance overdue by 3 years
+A123,Overdue,Water Inspection overdue by 1 year
+A123,Overdue,Floor Inspection overdue by 4 years
+A123,Overdue,Last Painted overdue by 2 years
+A123,Overdue,Electricity Maintenance overdue by 3 years
+A122,Overdue,Water Inspection overdue by 1 year
+A122,Overdue,Floor Inspection overdue by 4 years
+A122,Overdue,Last Painted overdue by 2 years
+A122,Overdue,Electricity Maintenance overdue by 3 years
+A121,Overdue,Water Inspection overdue by 1 year
+A121,Overdue,Floor Inspection overdue by 4 years
+A121,Overdue,Last Painted overdue by 2 years
+A121,Overdue,Electricity Maintenance overdue by 3 years
+A128,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-06-23, which is more than 1 year ago."
+A128,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-10, which is more than 4 years ago."
+A128,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-04-14, which is more than 2 years ago."
+A128,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A129,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-04-05, which is more than 1 year ago."
+A129,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2025-04-16, which is more than 4 years ago."
+A129,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-02-23, which is more than 2 years ago."
+A129,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-24, which is more than 3 years ago."
+A130,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-05, which is more than 1 year ago."
+A130,Overdue,"Floor Inspection is due every 4 years, but the last inspection was on 2024-05-03, which is more than 4 years ago."
+A130,Overdue,"Last Painted is due every 2 years, but the last inspection was on 2025-06-20, which is more than 2 years ago."
+A130,Overdue,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-03, which is more than 3 years ago."
+A103,Overdue,Last Painted inspection is overdue by 1 year
+A103,Overdue,Water Inspection is overdue by 1 year
+A104,Overdue,Last Painted inspection is overdue by 1 year
+A104,Overdue,Water Inspection is overdue by 1 year
+A105,Overdue,Last Painted inspection is overdue by 1 year
+A105,Overdue,Water Inspection is overdue by 1 year
+A108,Overdue,Last Painted inspection is overdue by 1 year.
+A108,Overdue,Water Inspection is overdue by 1 year.
+A109,Overdue,Last Painted inspection is overdue by 2 years.
+A109,Overdue,Water Inspection is overdue by 1 year.
+A110,Due,Last Painted inspection is due in 1 year.
+A110,Due,Water Inspection is due in 1 year.
+A112,Due,Water Inspection is due every 1 year
+A112,Due,Floor Inspection is due every 4 years
+A112,Due,Last Painted is due every 2 years
+A112,Due,Electricity Maintenance is due every 3 years
+A113,Due,Water Inspection is due every 1 year
+A113,Due,Floor Inspection is due every 4 years
+A113,Due,Last Painted is due every 2 years
+A113,Due,Electricity Maintenance is due every 3 years
+A114,Due,Water Inspection is due every 1 year
+A114,Due,Floor Inspection is due every 4 years
+A114,Due,Last Painted is due every 2 years
+A114,Due,Electricity Maintenance is due every 3 years
+A115,Due,Water Inspection is due every 1 year
+A115,Due,Floor Inspection is due every 4 years
+A115,Due,Last Painted is due every 2 years
+A115,Due,Electricity Maintenance is due every 3 years
+A118,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-05-26, which is more than 1 year ago."
+A120,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-07-12, which is more than 1 year ago."
+A118,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-26, which is more than 4 years ago."
+A120,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-06-29, which is more than 4 years ago."
+A118,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-01-25, which is more than 2 years ago."
+A120,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-01, which is more than 2 years ago."
+A118,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-01-27, which is more than 3 years ago."
+A120,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-09, which is more than 3 years ago."
+A117,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-30, which is more than 1 year ago."
+A119,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-08-13, which is more than 1 year ago."
+A117,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-07, which is more than 4 years ago."
+A119,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-01, which is more than 4 years ago."
+A117,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-05-24, which is more than 2 years ago."
+A119,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-10, which is more than 2 years ago."
+A117,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-15, which is more than 3 years ago."
+A119,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-07-06, which is more than 3 years ago."
+A116,Due,"Water Inspection is due every 1 year, but the last inspection was on 2026-06-03, which is more than 1 year ago."
+A116,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-23, which is more than 4 years ago."
+A116,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-02-06, which is more than 2 years ago."
+A116,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-08, which is more than 3 years ago."
+A125,Overdue,Water Inspection overdue by 1 year
+A125,Overdue,Floor Inspection overdue by 4 years
+A125,Overdue,Last Painted overdue by 2 years
+A125,Overdue,Electricity Maintenance overdue by 3 years
+A124,Overdue,Water Inspection overdue by 1 year
+A124,Overdue,Floor Inspection overdue by 4 years
+A124,Overdue,Last Painted overdue by 2 years
+A124,Overdue,Electricity Maintenance overdue by 3 years
+A123,Overdue,Water Inspection overdue by 1 year
+A123,Overdue,Floor Inspection overdue by 4 years
+A123,Overdue,Last Painted overdue by 2 years
+A123,Overdue,Electricity Maintenance overdue by 3 years
+A122,Overdue,Water Inspection overdue by 1 year
+A122,Overdue,Floor Inspection overdue by 4 years
+A122,Overdue,Last Painted overdue by 2 years
+A122,Overdue,Electricity Maintenance overdue by 3 years
+A121,Overdue,Water Inspection overdue by 1 year
+A121,Overdue,Floor Inspection overdue by 4 years
+A121,Overdue,Last Painted overdue by 2 years
+A121,Overdue,Electricity Maintenance overdue by 3 years
+A128,Overdue,Water Inspection overdue by 1 year
+A128,Overdue,Floor Inspection overdue by 1 year
+A128,Overdue,Last Painted overdue by 1 year
+A128,Overdue,Electricity Maintenance overdue by 1 year
+A130,Overdue,Floor Inspection overdue by 1 year
+A130,Overdue,Last Painted overdue by 1 year
+A130,Overdue,Water Inspection overdue by 1 year
+A130,Overdue,Electricity Maintenance overdue by 1 year
+A103,Overdue,Last Painted inspection is overdue by 1 year
+A103,Overdue,Water Inspection is overdue by 1 year
+A104,Overdue,Last Painted inspection is overdue by 1 year
+A104,Overdue,Water Inspection is overdue by 1 year
+A105,Overdue,Last Painted inspection is overdue by 1 year
+A105,Overdue,Water Inspection is overdue by 1 year
+A108,Overdue,Last Painted inspection is overdue by 1 year.
+A108,Overdue,Water Inspection is overdue by 1 year.
+A109,Overdue,Last Painted inspection is overdue by 2 years.
+A109,Overdue,Water Inspection is overdue by 1 year.
+A110,Due,Last Painted inspection is due in 1 year.
+A110,Due,Water Inspection is due in 1 year.
+A112,Due,Water Inspection is due every 1 year
+A112,Due,Floor Inspection is due every 4 years
+A112,Due,Last Painted is due every 2 years
+A112,Due,Electricity Maintenance is due every 3 years
+A113,Due,Water Inspection is due every 1 year
+A113,Due,Floor Inspection is due every 4 years
+A113,Due,Last Painted is due every 2 years
+A113,Due,Electricity Maintenance is due every 3 years
+A114,Due,Water Inspection is due every 1 year
+A114,Due,Floor Inspection is due every 4 years
+A114,Due,Last Painted is due every 2 years
+A114,Due,Electricity Maintenance is due every 3 years
+A115,Due,Water Inspection is due every 1 year
+A115,Due,Floor Inspection is due every 4 years
+A115,Due,Last Painted is due every 2 years
+A115,Due,Electricity Maintenance is due every 3 years
+A118,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-05-26, which is more than 1 year ago."
+A120,Overdue,"Water Inspection is due every 1 year, but the last inspection was on 2026-07-12, which is more than 1 year ago."
+A118,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-26, which is more than 4 years ago."
+A120,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-06-29, which is more than 4 years ago."
+A118,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-01-25, which is more than 2 years ago."
+A120,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-01, which is more than 2 years ago."
+A118,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-01-27, which is more than 3 years ago."
+A120,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-09, which is more than 3 years ago."
+A117,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-07-30, which is more than 1 year ago."
+A119,Due,"Water Inspection is due every 1 year, but the last inspection was on 2025-08-13, which is more than 1 year ago."
+A117,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-07, which is more than 4 years ago."
+A119,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-07-01, which is more than 4 years ago."
+A117,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-05-24, which is more than 2 years ago."
+A119,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-07-10, which is more than 2 years ago."
+A117,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-05-15, which is more than 3 years ago."
+A119,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-07-06, which is more than 3 years ago."
+A116,Due,"Water Inspection is due every 1 year, but the last inspection was on 2026-06-03, which is more than 1 year ago."
+A116,Due,"Floor Inspection is due every 4 years, but the last inspection was on 2025-03-23, which is more than 4 years ago."
+A116,Due,"Last Painted is due every 2 years, but the last inspection was on 2025-02-06, which is more than 2 years ago."
+A116,Due,"Electricity Maintenance is due every 3 years, but the last inspection was on 2024-04-08, which is more than 3 years ago."
+A125,Overdue,Water Inspection overdue by 1 year
+A125,Overdue,Floor Inspection overdue by 4 years
+A125,Overdue,Last Painted overdue by 2 years
+A125,Overdue,Electricity Maintenance overdue by 3 years
+A124,Overdue,Water Inspection overdue by 1 year
+A124,Overdue,Floor Inspection overdue by 4 years
+A124,Overdue,Last Painted overdue by 2 years
+A124,Overdue,Electricity Maintenance overdue by 3 years
+A123,Overdue,Water Inspection overdue by 1 year
+A123,Overdue,Floor Inspection overdue by 4 years
+A123,Overdue,Last Painted overdue by 2 years
+A123,Overdue,Electricity Maintenance overdue by 3 years
+A122,Overdue,Water Inspection overdue by 1 year
+A122,Overdue,Floor Inspection overdue by 4 years
+A122,Overdue,Last Painted overdue by 2 years
+A122,Overdue,Electricity Maintenance overdue by 3 years
+A121,Overdue,Water Inspection overdue by 1 year
+A121,Overdue,Floor Inspection overdue by 4 years
+A121,Overdue,Last Painted overdue by 2 years
+A121,Overdue,Electricity Maintenance overdue by 3 years
+A128,Overdue,Water Inspection is overdue by 1 year
+A128,Overdue,Floor Inspection is overdue by 1 year
+A128,Overdue,Last Painted is overdue by 1 year
+A127,Overdue,Water Inspection is overdue by 1 year
+A127,Overdue,Floor Inspection is overdue by 1 year
+A127,Overdue,Last Painted is overdue by 1 year
+A126,Overdue,Water Inspection is overdue by 1 year
+A126,Overdue,Floor Inspection is overdue by 1 year
+A126,Overdue,Last Painted is overdue by 1 year
+A129,Due,Water Inspection is due in 1 year
+A129,Due,Floor Inspection is due in 3 years
+A129,Due,Last Painted is due in 1 year
+A130,Due,Water Inspection is due in 1 year
+A130,Due,Floor Inspection is due in 3 years
+A130,Due,Last Painted is due in 1 year

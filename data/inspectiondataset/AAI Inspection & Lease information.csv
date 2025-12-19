@@ -1,0 +1,121 @@
+Apartment,Type,Inspection Date,Inspection Status,Lease ID,Building,Tenant Name,Start Date,End Date,Rent,Lease Status,Manager,Tenant mail id 
+A101,Electricity Maintenance,2024-02-16,Resolved,L0005,Building A,Nancy Sanchez,2024-06-24,2025-06-24,2800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A101,Floor Inspection,2024-12-26,Resolved,L0005,Building A,Nancy Sanchez,2024-06-24,2025-06-24,2800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A101,Last Painted,2025-02-24,Resolved,L0005,Building A,Nancy Sanchez,2024-06-24,2025-06-24,2800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A101,Water Inspection,2025-07-28,Resolved,L0005,Building A,Nancy Sanchez,2024-06-24,2025-06-24,2800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A102,Electricity Maintenance,2024-02-01,Resolved,L0011,Building A,Stephanie Robinson,2025-04-15,2026-04-15,3100,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A102,Floor Inspection,2025-01-29,Resolved,L0011,Building A,Stephanie Robinson,2025-04-15,2026-04-15,3100,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A102,Last Painted,2025-02-01,Resolved,L0011,Building A,Stephanie Robinson,2025-04-15,2026-04-15,3100,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A102,Water Inspection,2026-03-10,Resolved,L0011,Building A,Stephanie Robinson,2025-04-15,2026-04-15,3100,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A103,Electricity Maintenance,2024-03-22,Resolved,L0016,Building A,Kevin Coffey,2024-06-18,2025-06-18,4200,Expired,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A103,Floor Inspection,2025-04-14,Resolved,L0016,Building A,Kevin Coffey,2024-06-18,2025-06-18,4200,Expired,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A103,Last Painted,2025-04-19,Resolved,L0016,Building A,Kevin Coffey,2024-06-18,2025-06-18,4200,Expired,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A103,Water Inspection,2025-06-16,Resolved,L0016,Building A,Kevin Coffey,2024-06-18,2025-06-18,4200,Expired,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A104,Electricity Maintenance,2024-03-01,Resolved,L0022,Building A,Alex Bishop,2025-04-07,2026-04-07,4600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A104,Floor Inspection,2025-04-17,Resolved,L0022,Building A,Alex Bishop,2025-04-07,2026-04-07,4600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A104,Last Painted,2025-01-03,Resolved,L0022,Building A,Alex Bishop,2025-04-07,2026-04-07,4600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A104,Water Inspection,2026-05-13,Resolved,L0022,Building A,Alex Bishop,2025-04-07,2026-04-07,4600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A105,Electricity Maintenance,2024-04-29,Resolved,L0028,Building A,Carrie Brown,2025-07-10,2026-07-10,4400,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A105,Floor Inspection,2025-06-02,Resolved,L0028,Building A,Carrie Brown,2025-07-10,2026-07-10,4400,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A105,Last Painted,2025-05-24,Resolved,L0028,Building A,Carrie Brown,2025-07-10,2026-07-10,4400,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A105,Water Inspection,2026-06-23,Resolved,L0028,Building A,Carrie Brown,2025-07-10,2026-07-10,4400,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A106,Electricity Maintenance,2024-08-09,Resolved,L0033,Building A,Scott Henry,2024-06-24,2025-06-24,4400,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A106,Floor Inspection,2025-07-06,Resolved,L0033,Building A,Scott Henry,2024-06-24,2025-06-24,4400,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A106,Last Painted,2025-07-22,Resolved,L0033,Building A,Scott Henry,2024-06-24,2025-06-24,4400,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A106,Water Inspection,2025-06-16,Resolved,L0033,Building A,Scott Henry,2024-06-24,2025-06-24,4400,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A107,Electricity Maintenance,2024-02-06,Resolved,L0039,Building A,Linda Meza,2025-05-09,2026-05-09,4400,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A107,Floor Inspection,2025-04-14,Resolved,L0039,Building A,Linda Meza,2025-05-09,2026-05-09,4400,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A107,Last Painted,2025-05-04,Resolved,L0039,Building A,Linda Meza,2025-05-09,2026-05-09,4400,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A107,Water Inspection,2026-02-20,Resolved,L0039,Building A,Linda Meza,2025-05-09,2026-05-09,4400,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A108,Electricity Maintenance,2024-07-17,Resolved,L0044,Building A,Charles Smith Jr.,2024-06-13,2025-06-13,3700,Expired,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A108,Floor Inspection,2025-07-28,Resolved,L0044,Building A,Charles Smith Jr.,2024-06-13,2025-06-13,3700,Expired,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A108,Last Painted,2025-06-23,Resolved,L0044,Building A,Charles Smith Jr.,2024-06-13,2025-06-13,3700,Expired,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A108,Water Inspection,2025-07-24,Resolved,L0044,Building A,Charles Smith Jr.,2024-06-13,2025-06-13,3700,Expired,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A109,Electricity Maintenance,2024-06-28,Resolved,L0049,Building A,Felicia Lambert,2024-06-16,2025-06-16,1500,Expired,Subash Ramu,Subash.Ramu@gwcdata.ai
+A109,Floor Inspection,2025-04-16,Resolved,L0049,Building A,Felicia Lambert,2024-06-16,2025-06-16,1500,Expired,Subash Ramu,Subash.Ramu@gwcdata.ai
+A109,Last Painted,2025-03-16,Resolved,L0049,Building A,Felicia Lambert,2024-06-16,2025-06-16,1500,Expired,Subash Ramu,Subash.Ramu@gwcdata.ai
+A109,Water Inspection,2025-07-15,Resolved,L0049,Building A,Felicia Lambert,2024-06-16,2025-06-16,1500,Expired,Subash Ramu,Subash.Ramu@gwcdata.ai
+A110,Electricity Maintenance,2024-03-05,Resolved,L0055,Building A,Jonathan Mcknight,2025-04-23,2026-04-23,4600,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A110,Floor Inspection,2025-05-17,Resolved,L0055,Building A,Jonathan Mcknight,2025-04-23,2026-04-23,4600,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A110,Last Painted,2025-02-02,Resolved,L0055,Building A,Jonathan Mcknight,2025-04-23,2026-04-23,4600,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A110,Water Inspection,2026-04-23,Resolved,L0055,Building A,Jonathan Mcknight,2025-04-23,2026-04-23,4600,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A111,Electricity Maintenance,2024-05-18,Resolved,L0060,Building A,Alexandra Mitchell,2024-06-27,2025-06-27,1800,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A111,Floor Inspection,2025-07-22,Resolved,L0060,Building A,Alexandra Mitchell,2024-06-27,2025-06-27,1800,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A111,Last Painted,2025-06-27,Resolved,L0060,Building A,Alexandra Mitchell,2024-06-27,2025-06-27,1800,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A111,Water Inspection,2025-04-21,Resolved,L0060,Building A,Alexandra Mitchell,2024-06-27,2025-06-27,1800,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A112,Electricity Maintenance,2024-03-16,Resolved,L0065,Building A,Rob Sinclair,2024-05-13,2025-05-12,3300,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A112,Floor Inspection,2025-03-18,Resolved,L0065,Building A,Rob Sinclair,2024-05-13,2025-05-12,3300,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A112,Last Painted,2025-04-15,Resolved,L0065,Building A,Rob Sinclair,2024-05-13,2025-05-12,3300,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A112,Water Inspection,2025-06-25,Resolved,L0065,Building A,Rob Sinclair,2024-05-13,2025-05-12,3300,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A113,Electricity Maintenance,2024-11-06,Resolved,L0070,Building A,Kathy,2024-09-25,2025-09-25,3600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A113,Floor Inspection,2025-08-11,Resolved,L0070,Building A,Kathy,2024-09-25,2025-09-25,3600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A113,Last Painted,2025-11-10,Resolved,L0070,Building A,Kathy,2024-09-25,2025-09-25,3600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A113,Water Inspection,2025-09-25,Resolved,L0070,Building A,Kathy,2024-09-25,2025-09-25,3600,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A114,Electricity Maintenance,2024-07-17,Resolved,L0075,Building A,David Hickman,2024-06-20,2025-06-20,4800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A114,Floor Inspection,2025-03-18,Resolved,L0075,Building A,David Hickman,2024-06-20,2025-06-20,4800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A114,Last Painted,2025-05-26,Resolved,L0075,Building A,David Hickman,2024-06-20,2025-06-20,4800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A114,Water Inspection,2025-07-02,Resolved,L0075,Building A,David Hickman,2024-06-20,2025-06-20,4800,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A115,Electricity Maintenance,2024-06-13,Resolved,L0080,Building A,Danial,2024-06-16,2025-06-16,4500,Ended,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A115,Floor Inspection,2025-05-30,Resolved,L0080,Building A,Danial,2024-06-16,2025-06-16,4500,Ended,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A115,Last Painted,2025-07-06,Resolved,L0080,Building A,Danial,2024-06-16,2025-06-16,4500,Ended,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A115,Water Inspection,2025-07-02,Resolved,L0080,Building A,Danial,2024-06-16,2025-06-16,4500,Ended,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A116,Electricity Maintenance,2024-04-08,Resolved,L0086,Building A,Mathew Lee,2025-04-20,2026-04-20,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A116,Floor Inspection,2025-03-23,Resolved,L0086,Building A,Mathew Lee,2025-04-20,2026-04-20,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A116,Last Painted,2025-02-06,Resolved,L0086,Building A,Mathew Lee,2025-04-20,2026-04-20,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A116,Water Inspection,2026-06-03,Resolved,L0086,Building A,Mathew Lee,2025-04-20,2026-04-20,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A117,Electricity Maintenance,2024-05-15,Resolved,L0091,Building A,Edwin Mccormick,2024-06-26,2025-06-26,3000,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A117,Floor Inspection,2025-07-07,Resolved,L0091,Building A,Edwin Mccormick,2024-06-26,2025-06-26,3000,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A117,Last Painted,2025-05-24,Resolved,L0091,Building A,Edwin Mccormick,2024-06-26,2025-06-26,3000,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A117,Water Inspection,2025-07-30,Resolved,L0091,Building A,Edwin Mccormick,2024-06-26,2025-06-26,3000,Active,Subash Ramu,thulasivasan@gwcdata.ai
+A118,Electricity Maintenance,2024-01-27,Resolved,L0097,Building A,Felicia Perez,2025-04-10,2026-04-10,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A118,Floor Inspection,2025-03-26,Resolved,L0097,Building A,Felicia Perez,2025-04-10,2026-04-10,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A118,Last Painted,2025-01-25,Resolved,L0097,Building A,Felicia Perez,2025-04-10,2026-04-10,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A118,Water Inspection,2026-05-26,Resolved,L0097,Building A,Felicia Perez,2025-04-10,2026-04-10,3500,Active,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A119,Electricity Maintenance,2024-07-06,Resolved,L0102,Building A,Jenifer,2024-08-21,2025-08-21,4400,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A119,Floor Inspection,2025-07-01,Resolved,L0102,Building A,Jenifer,2024-08-21,2025-08-21,4400,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A119,Last Painted,2025-07-10,Resolved,L0102,Building A,Jenifer,2024-08-21,2025-08-21,4400,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A119,Water Inspection,2025-08-13,Resolved,L0102,Building A,Jenifer,2024-08-21,2025-08-21,4400,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A120,Electricity Maintenance,2024-04-09,Resolved,L0108,Building A,Deborah Cortez,2025-06-09,2026-06-09,4000,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A120,Floor Inspection,2025-06-29,Resolved,L0108,Building A,Deborah Cortez,2025-06-09,2026-06-09,4000,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A120,Last Painted,2025-07-01,Resolved,L0108,Building A,Deborah Cortez,2025-06-09,2026-06-09,4000,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A120,Water Inspection,2026-07-12,Resolved,L0108,Building A,Deborah Cortez,2025-06-09,2026-06-09,4000,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A121,Electricity Maintenance,2024-05-28,Resolved,L0113,Building A,Gregory Banks,2024-06-27,2025-06-27,2000,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A121,Floor Inspection,2025-04-16,Resolved,L0113,Building A,Gregory Banks,2024-06-27,2025-06-27,2000,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A121,Last Painted,2025-08-05,Resolved,L0113,Building A,Gregory Banks,2024-06-27,2025-06-27,2000,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A121,Water Inspection,2025-08-10,Resolved,L0113,Building A,Gregory Banks,2024-06-27,2025-06-27,2000,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A122,Electricity Maintenance,2024-04-29,Resolved,L0119,Building A,Justin Valencia,2025-04-26,2026-04-26,3600,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A122,Floor Inspection,2025-04-03,Resolved,L0119,Building A,Justin Valencia,2025-04-26,2026-04-26,3600,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A122,Last Painted,2025-05-19,Resolved,L0119,Building A,Justin Valencia,2025-04-26,2026-04-26,3600,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A122,Water Inspection,2026-04-27,Resolved,L0119,Building A,Justin Valencia,2025-04-26,2026-04-26,3600,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A123,Electricity Maintenance,2024-02-18,Resolved,L0125,Building A,Mindy Martin,2025-04-08,2026-04-08,4200,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A123,Floor Inspection,2025-04-10,Resolved,L0125,Building A,Mindy Martin,2025-04-08,2026-04-08,4200,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A123,Last Painted,2025-03-23,Resolved,L0125,Building A,Mindy Martin,2025-04-08,2026-04-08,4200,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A123,Water Inspection,2026-03-20,Resolved,L0125,Building A,Mindy Martin,2025-04-08,2026-04-08,4200,Active,Subash Ramu,tamilselvam.a@gwcdata.ai
+A124,Electricity Maintenance,2024-05-01,Resolved,L0131,Building A,Douglas Gutierrez,2025-04-08,2026-04-08,2200,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A124,Floor Inspection,2025-02-14,Resolved,L0131,Building A,Douglas Gutierrez,2025-04-08,2026-04-08,2200,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A124,Last Painted,2025-03-26,Resolved,L0131,Building A,Douglas Gutierrez,2025-04-08,2026-04-08,2200,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A124,Water Inspection,2026-02-10,Resolved,L0131,Building A,Douglas Gutierrez,2025-04-08,2026-04-08,2200,Active,Subash Ramu,Subash.Ramu@gwcdata.ai
+A125,Electricity Maintenance,2024-07-05,Resolved,L0136,Building A,Jeremy Jones,2024-06-24,2025-06-24,2700,Ended,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A125,Floor Inspection,2025-05-21,Resolved,L0136,Building A,Jeremy Jones,2024-06-24,2025-06-24,2700,Ended,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A125,Last Painted,2025-04-26,Resolved,L0136,Building A,Jeremy Jones,2024-06-24,2025-06-24,2700,Ended,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A125,Water Inspection,2025-05-19,Resolved,L0136,Building A,Jeremy Jones,2024-06-24,2025-06-24,2700,Ended,Subash Ramu,Keerthanaa.S@gwcdata.ai
+A126,Electricity Maintenance,2024-05-12,Resolved,L0141,Building A,Mia Chapman,2024-06-15,2025-06-15,3000,Expired,Subash Ramu,thulasivasan@gwcdata.ai
+A126,Floor Inspection,2025-06-15,Resolved,L0141,Building A,Mia Chapman,2024-06-15,2025-06-15,3000,Expired,Subash Ramu,thulasivasan@gwcdata.ai
+A126,Last Painted,2025-05-18,Resolved,L0141,Building A,Mia Chapman,2024-06-15,2025-06-15,3000,Expired,Subash Ramu,thulasivasan@gwcdata.ai
+A126,Water Inspection,2025-07-16,Resolved,L0141,Building A,Mia Chapman,2024-06-15,2025-06-15,3000,Expired,Subash Ramu,thulasivasan@gwcdata.ai
+A127,Electricity Maintenance,2024-06-21,Resolved,L0147,Building A,David Peters,2025-05-20,2026-05-20,4400,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A127,Floor Inspection,2025-06-30,Resolved,L0147,Building A,David Peters,2025-05-20,2026-05-20,4400,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A127,Last Painted,2025-06-06,Resolved,L0147,Building A,David Peters,2025-05-20,2026-05-20,4400,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A127,Water Inspection,2026-05-30,Resolved,L0147,Building A,David Peters,2025-05-20,2026-05-20,4400,Active,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A128,Electricity Maintenance,2024-05-03,Resolved,L0152,Building A,Alen Raymond,2024-06-15,2025-06-15,4600,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A128,Floor Inspection,2025-04-10,Resolved,L0152,Building A,Alen Raymond,2024-06-15,2025-06-15,4600,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A128,Last Painted,2025-04-14,Resolved,L0152,Building A,Alen Raymond,2024-06-15,2025-06-15,4600,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A128,Water Inspection,2025-06-23,Resolved,L0152,Building A,Alen Raymond,2024-06-15,2025-06-15,4600,Ended,Subash Ramu,Nagasundara.moorthy@gwcdata.ai
+A129,Electricity Maintenance,2024-05-24,Resolved,L0158,Building A,Laura Ramirez,2025-05-20,2026-05-20,2100,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A129,Floor Inspection,2025-04-16,Resolved,L0158,Building A,Laura Ramirez,2025-05-20,2026-05-20,2100,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A129,Last Painted,2025-02-23,Resolved,L0158,Building A,Laura Ramirez,2025-05-20,2026-05-20,2100,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A129,Water Inspection,2026-04-05,Resolved,L0158,Building A,Laura Ramirez,2025-05-20,2026-05-20,2100,Active,Subash Ramu,shanmugavel.muthuraj@gwcdata.ai
+A130,Electricity Maintenance,2024-05-03,Resolved,L0163,Building A,Derek Barnett,2024-06-21,2025-06-21,4700,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A130,Floor Inspection,2024-05-03,Resolved,L0163,Building A,Derek Barnett,2024-06-21,2025-06-21,4700,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A130,Last Painted,2025-06-20,Resolved,L0163,Building A,Derek Barnett,2024-06-21,2025-06-21,4700,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
+A130,Water Inspection,2025-07-05,Resolved,L0163,Building A,Derek Barnett,2024-06-21,2025-06-21,4700,Active,Subash Ramu,pugal.manivelan@gwcdata.ai
